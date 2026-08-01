@@ -94,7 +94,7 @@ lib/
 │
 └── assets/
     ├── images/
-    └── icons/
+
 ```
 
 ---
