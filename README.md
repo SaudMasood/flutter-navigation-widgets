@@ -109,7 +109,7 @@ lib/
 
 <br><br>
 
-<img src="lib/assets/images/login_screen.jpg" width="220"/>
+<img src="lib/assets/images/login_screen.png" width="220"/>
 
 </td>
 
@@ -119,7 +119,7 @@ lib/
 
 <br><br>
 
-<img src="lib/assets/images/signup_screen.jpg" width="220"/>
+<img src="lib/assets/images/signup_screen.png" width="220"/>
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ lib/
 
 <br><br>
 
-<img src="lib/assets/images/home_screen.jpg" width="220"/>
+<img src="lib/assets/images/home_screen.png" width="220"/>
 
 </td>
 
@@ -141,7 +141,7 @@ lib/
 
 <br><br>
 
-<img src="lib/assets/images/profile_screen.jpg" width="220"/>
+<img src="lib/assets/images/profile_screen.png" width="220"/>
 
 </td>
 </tr>
