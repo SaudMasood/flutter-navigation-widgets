@@ -98,8 +98,55 @@ lib/
 ```
 
 ---
-![Uploading image.png…]()
+## 📸 App Screenshots
 
+<table align="center">
+
+<tr>
+<td align="center">
+
+<b>🔐 Login Screen</b>
+
+<br><br>
+
+<img src="lib/assets/images/login_screen.jpg" width="220"/>
+
+</td>
+
+<td align="center">
+
+<b>📝 Sign Up Screen</b>
+
+<br><br>
+
+<img src="lib/assets/images/signup_screen.jpg" width="220"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<b>🏠 Home Screen</b>
+
+<br><br>
+
+<img src="lib/assets/images/home_screen.jpg" width="220"/>
+
+</td>
+
+<td align="center">
+
+<b>👤 Profile Screen</b>
+
+<br><br>
+
+<img src="lib/assets/images/profile_screen.jpg" width="220"/>
+
+</td>
+</tr>
+
+</table>
 ---
 
 ## 🚀 Getting Started
